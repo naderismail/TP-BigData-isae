@@ -1,5 +1,7 @@
 # Run the steps one by one and replace 'ismail' with 'your name':
-USER_NAME="ismail"
+# USER_NAME="ismail"
+# Run the steps one by one
+USER_NAME="${USER:-$(whoami)}"
 mkdir -p /tmp/docker-"$USER_NAME"
 mkdir -p ~/.config/systemd/user/docker.service.d
 cat <<'EOF' > ~/.config/systemd/user/docker.service.d/env.conf
